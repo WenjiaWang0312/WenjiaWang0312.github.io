@@ -166,10 +166,11 @@ def format_range(start: object, end: object) -> str:
 def render_education(entries: list[dict[str, object]]) -> str:
     lines = [r"    \section{Education}", ""]
     for entry in entries:
+        date_display = entry.get("dateDisplay") or format_range(entry.get("startDate"), entry.get("endDate"))
         lines.extend(
             [
                 r"        \begin{twocolentry}{",
-                rf"        \textit{{{latex_escape(format_range(entry.get('startDate'), entry.get('endDate')))}}}}}",
+                rf"        \textit{{{latex_escape(date_display)}}}}}",
                 r"            \textbf{" + latex_escape(entry.get("institution", "")) + "}",
                 "",
                 r"            \textit{" + latex_escape(entry.get("area", "")) + "}",

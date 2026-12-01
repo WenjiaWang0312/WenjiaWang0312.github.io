@@ -101,9 +101,10 @@
       "area": "Ph.D. in Computer Science",
       "studyType": "",
       "startDate": "2023-01",
-      "endDate": "2026-11 (defense passed)",
+      "endDate": "2026-11",
+      "dateDisplay": "Graduated in November 2026",
       "location": "Hong Kong SAR, China",
-      "detail": "Supervised by Prof. Taku Komura; successfully defended on November 5, 2026.",
+      "detail": "Supervised by Prof. Taku Komura.",
       "gpa": null,
       "courses": []
     },
