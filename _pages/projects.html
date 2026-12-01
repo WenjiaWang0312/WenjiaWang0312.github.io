@@ -1,0 +1,52 @@
+---
+layout: archive
+title: "Projects"
+permalink: /projects/
+redirect_from:
+  - /publications/
+author_profile: true
+---
+
+{% if site.author.googlescholar %}
+  <div class="wordwrap">You can also find my papers on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
+{% endif %}
+
+{% include base_path %}
+
+{% assign visible_publications = site.publications | where_exp: "item", "item.published != false" | sort: "date" | reverse %}
+{% assign publications_by_year = visible_publications | group_by_exp: "post", "post.date | date: '%Y'" %}
+
+{% for year_group in publications_by_year %}
+  {% assign year_items_by_date = year_group.items | sort: "date" | reverse %}
+  {% assign year_items_with_priority = year_items_by_date | where_exp: "post", "post.sort_priority" | sort: "sort_priority" | reverse %}
+  {% assign year_items_without_priority = year_items_by_date | where_exp: "post", "post.sort_priority == nil" %}
+  {% assign ordered_year_items = year_items_with_priority | concat: year_items_without_priority %}
+  {% assign year_count = year_group.items | size %}
+  {% if year_group.name == '2021' %}
+    {% assign year_count = year_count | plus: 1 %}
+  {% endif %}
+  <details class="publication-year" open>
+    <summary>{{ year_group.name }} <span class="publication-year-count">({{ year_count }})</span></summary>
+    {% if year_group.name == '2021' %}
+      {% assign mmhuman3d = site.data.github_stats.mmhuman3d %}
+      <div class="list__item">
+        <article class="archive__item archive__item--publication">
+          <div class="archive__item-teaser archive__item-teaser--publication">
+            <img src="{{ '/assets/mmhuman3d.gif' | relative_url }}" alt="MMHuman3D preview" loading="lazy">
+          </div>
+          <div class="archive__item-body archive__item-body--publication">
+            <h2 class="archive__item-title"><a href="https://github.com/open-mmlab/mmhuman3d">MMHuman3D</a></h2>
+            <p class="publication-meta-line"><strong>Open-source project</strong> · Core developer</p>
+            <p>OpenMMLab's PyTorch toolbox for 3D human modeling, with a unified dataset interface and visualization tools.</p>
+            {% if mmhuman3d.stars %}
+              <p><a href="https://github.com/open-mmlab/mmhuman3d/stargazers"><i class="fas fa-star" aria-hidden="true"></i> {{ mmhuman3d.stars }} GitHub stars</a></p>
+            {% endif %}
+          </div>
+        </article>
+      </div>
+    {% endif %}
+    {% for post in ordered_year_items %}
+      {% include archive-single.html %}
+    {% endfor %}
+  </details>
+{% endfor %}

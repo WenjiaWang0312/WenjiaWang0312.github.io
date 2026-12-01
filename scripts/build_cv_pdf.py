@@ -163,13 +163,6 @@ def format_range(start: object, end: object) -> str:
     return start_text or end_text
 
 
-def render_biography(paragraphs: list[object]) -> str:
-    lines = [r"    \section{Biography}", ""]
-    for paragraph in paragraphs:
-        lines.extend([latex_escape(paragraph), ""])
-    return "\n".join(lines).rstrip()
-
-
 def render_education(entries: list[dict[str, object]]) -> str:
     lines = [r"    \section{Education}", ""]
     for entry in entries:
@@ -299,7 +292,6 @@ def render_document(cv: dict[str, object], publications: list[dict[str, object]]
     \newsavebox\ANDbox
     \sbox\ANDbox{}""",
         render_header(basics),
-        render_biography(cv.get("biography", [])),
         render_education(cv.get("education", [])),
         render_publications(publications),
         render_work(cv.get("work", [])),

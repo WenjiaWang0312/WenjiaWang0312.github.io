@@ -30,10 +30,6 @@
       }
     ]
   },
-  "biography": [
-    "My research connects human-centric perception models, human physical foundation models, and unified humanoid control models. I study how geometry, motion, contact, and available sensor observations can form reusable interfaces between perception and physical execution.",
-    "My background combines a Computer Science Ph.D. at HKU with engineering degrees from Tongji University and NUAA, algorithm research at SenseTime and Tencent, and research experience at Shanghai AI Laboratory, Seele AI, and Noitom Robotics. At the Miro-CGVU Joint Lab, I help shape the long-term technical roadmap, connect complementary projects, and mentor researchers. I am seeking Robotics Research Scientist opportunities."
-  ],
   "work": [
     {
       "name": "Noitom Robotics",
