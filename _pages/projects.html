@@ -38,9 +38,9 @@ author_profile: true
             <h2 class="archive__item-title"><a href="https://github.com/open-mmlab/mmhuman3d">MMHuman3D</a></h2>
             <p class="publication-meta-line"><strong>Open-source project</strong> · Core developer</p>
             <p>OpenMMLab's PyTorch toolbox for 3D human modeling, with a unified dataset interface and visualization tools.</p>
-            {% if mmhuman3d.stars %}
-              <p><a href="https://github.com/open-mmlab/mmhuman3d/stargazers"><i class="fas fa-star" aria-hidden="true"></i> {{ mmhuman3d.stars }} GitHub stars</a></p>
-            {% endif %}
+            <div class="publication-links">
+              <a href="https://github.com/open-mmlab/mmhuman3d" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i> GitHub{% if mmhuman3d.stars %} · {{ mmhuman3d.stars }} stars{% endif %}</a>
+            </div>
           </div>
         </article>
       </div>
