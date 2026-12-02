@@ -151,7 +151,7 @@ def format_date(value: object) -> str:
     if not match:
         return text
     year, month = match.groups()
-    return f"{year}.{int(month)}"
+    return f"{year}.{month}"
 
 
 def format_range(start: object, end: object) -> str:
