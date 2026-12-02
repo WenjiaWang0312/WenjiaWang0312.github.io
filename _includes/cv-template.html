@@ -25,13 +25,7 @@
       <li class="cv-item">
         <div class="cv-item-header">
           <div class="cv-item-title">{{ education.area }}</div>
-          <div class="cv-item-date">
-            {% if education.dateDisplay %}
-              {{ education.dateDisplay }}
-            {% else %}
-              {% if education.startDate %}{{ education.startDate }}{% endif %}{% if education.endDate %}{% if education.startDate %} - {% endif %}{{ education.endDate }}{% endif %}
-            {% endif %}
-          </div>
+          <div class="cv-item-date">{% include cv-date-range.html entry=education %}</div>
         </div>
         <div class="cv-item-content">
           <div class="cv-item-subtitle">{{ education.institution }}{% if education.location %}, {{ education.location }}{% endif %}</div>
@@ -59,7 +53,7 @@
       <li class="cv-item">
         <div class="cv-item-header">
           <div class="cv-item-title">{{ work.position }}</div>
-          <div class="cv-item-date">{{ work.startDate }}{% if work.endDate %} - {{ work.endDate }}{% endif %}</div>
+          <div class="cv-item-date">{% include cv-date-range.html entry=work %}</div>
         </div>
         <div class="cv-item-content">
           <div class="cv-item-subtitle">{{ work.name }}{% if work.location %}, {{ work.location }}{% endif %}</div>

@@ -147,26 +147,25 @@ def render_header(basics: dict[str, object]) -> str:
 
 def format_date(value: object) -> str:
     text = str(value or "")
-    match = re.match(r"^(\d{4})-(\d{2})(.*)$", text)
+    match = re.fullmatch(r"(\d{4})-(\d{2})", text)
     if not match:
         return text
-    year, month, suffix = match.groups()
-    month_name = datetime.strptime(month, "%m").strftime("%b")
-    return f"{month_name} {year}{suffix}"
+    year, month = match.groups()
+    return f"{year}.{int(month)}"
 
 
 def format_range(start: object, end: object) -> str:
     start_text = format_date(start)
     end_text = format_date(end)
     if start_text and end_text:
-        return f"{start_text} -- {end_text}"
+        return f"{start_text}-{end_text}"
     return start_text or end_text
 
 
 def render_education(entries: list[dict[str, object]]) -> str:
     lines = [r"    \section{Education}", ""]
     for entry in entries:
-        date_display = entry.get("dateDisplay") or format_range(entry.get("startDate"), entry.get("endDate"))
+        date_display = format_range(entry.get("startDate"), entry.get("endDate"))
         lines.extend(
             [
                 r"        \begin{twocolentry}{",
