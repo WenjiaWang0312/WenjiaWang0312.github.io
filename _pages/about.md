@@ -68,11 +68,13 @@ redirect_from:
 
     <article class="archive__item archive__item--publication home-featured-item" itemscope itemtype="http://schema.org/CreativeWork">
       <div class="archive__item-teaser archive__item-teaser--publication">
-        <img src="/assets/publications/mirohand.png" alt="MiroHand teaser" loading="lazy" />
+        <a href="https://mirod.ai/blog/mirohand-1-0">
+          <img src="/assets/publications/mirohand.png" alt="MiroHand teaser" loading="lazy" />
+        </a>
       </div>
       <div class="archive__item-body archive__item-body--publication">
         <h3 class="archive__item-title home-featured-title" itemprop="headline">
-          MiroHand
+          <a href="https://mirod.ai/blog/mirohand-1-0">MiroHand</a>
           <span class="home-featured-venue"><span class="publication-type-badge publication-type-badge--tech-report" aria-label="Tech Report" style="background: #f07848 !important; color: #fff !important;">Tech Report</span> 2026</span>
         </h3>
         <p class="archive__item-excerpt" itemprop="description">A unified multimodal model for egocentric hand reconstruction, combining RGB, depth, and camera geometry with an agentic synthetic-data engine.</p>
