@@ -55,6 +55,21 @@ redirect_from:
   <div class="home-featured-list">
     <article class="archive__item archive__item--publication home-featured-item" itemscope itemtype="http://schema.org/CreativeWork">
       <div class="archive__item-teaser archive__item-teaser--publication">
+        <a href="https://li-zp21.github.io/CIRCA/">
+          <img src="/assets/publications/circa.png" alt="CIRCA teaser" loading="lazy" />
+        </a>
+      </div>
+      <div class="archive__item-body archive__item-body--publication">
+        <h3 class="archive__item-title home-featured-title" itemprop="headline">
+          <a href="https://li-zp21.github.io/CIRCA/">CIRCA</a>
+          <span class="home-featured-venue"><span class="publication-type-badge publication-type-badge--preprint" aria-label="Preprint" style="background: #e89118 !important; color: #fff !important;">Preprint</span> 2026</span>
+        </h3>
+        <p class="archive__item-excerpt" itemprop="description">Scene-grounded motion agents combine closed-loop vision-language planning and motion execution for long-horizon human-object-scene interaction.</p>
+      </div>
+    </article>
+
+    <article class="archive__item archive__item--publication home-featured-item" itemscope itemtype="http://schema.org/CreativeWork">
+      <div class="archive__item-teaser archive__item-teaser--publication">
         <img src="/assets/publications/surfomo.png" alt="SurFoMo teaser" loading="lazy" />
       </div>
       <div class="archive__item-body archive__item-body--publication">
