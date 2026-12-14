@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Wenjia Wang | 王文佳"
+title: "Wenjia Wang &#124; 王文佳"
 author_profile: true
 redirect_from: 
   - /about/
@@ -23,7 +23,7 @@ redirect_from:
   <h2 id="research-themes-title">Research Interests</h2>
   <p class="research-themes-intro">My research connects human prior models, world models, and humanoid intelligence.</p>
   <div class="research-themes-grid"><article class="research-theme-card" aria-label="Human Prior Model">
-  <div class="research-theme-media"><a class="research-theme-frame" href="/projects/zolly/"><img src="/assets/publications/zolly.jpg" alt="Zolly research results" loading="lazy" /></a><a class="research-theme-frame" href="https://yongtaoge.github.io/projects/humanwild/"><img src="/assets/publications/humanwild.png" alt="HumanWild research results" loading="lazy" /></a><a class="research-theme-frame" href="https://caizhongang.github.io/projects/HuMMan/"><img src="/assets/publications/humman.jpg" alt="HuMMan research results" loading="lazy" /></a><div class="research-theme-frame" aria-hidden="true"></div></div>
+  <div class="research-theme-media"><a class="research-theme-frame" href="/projects/zolly/"><img src="/assets/publications/zolly.jpg" alt="Zolly research results" loading="lazy" /></a><a class="research-theme-frame" href="https://yongtaoge.github.io/projects/humanwild/"><img src="/assets/publications/humanwild.png" alt="HumanWild research results" loading="lazy" /></a><a class="research-theme-frame" href="https://caizhongang.github.io/projects/HuMMan/"><img src="/assets/publications/humman.jpg" alt="HuMMan research results" loading="lazy" /></a></div>
   <div class="research-theme-copy"><h3>Human Prior Model</h3><p class="research-theme-description">Learning human representations from perception, motion and physical interactions.</p></div>
 </article>
 <article class="research-theme-card" aria-label="World Model">
@@ -109,20 +109,6 @@ redirect_from:
       </div>
     </article>
 
-    <article class="archive__item archive__item--publication home-featured-item" itemscope itemtype="http://schema.org/CreativeWork">
-      <div class="archive__item-teaser archive__item-teaser--publication">
-        <a href="/projects/embodmocap/">
-          <img src="/projects/embodmocap/teaser.jpg" alt="EmbodMocap teaser" loading="lazy" />
-        </a>
-      </div>
-      <div class="archive__item-body archive__item-body--publication">
-        <h3 class="archive__item-title home-featured-title" itemprop="headline">
-          <a href="/projects/embodmocap/">EmbodMocap</a>
-          <span class="home-featured-venue"><span class="publication-type-badge publication-type-badge--conference" aria-label="Conference" style="background: #2575c4 !important; color: #fff !important;">Conf</span><i>CVPR</i> 2026</span>
-        </h3>
-        <p class="archive__item-excerpt" itemprop="description">Reconstructs human motion and scenes using two moving iPhones, preserving the spatial relationships needed for scene-aware motion tracking and robot learning.</p>
-      </div>
-    </article>
   </div>
 </section>
 
